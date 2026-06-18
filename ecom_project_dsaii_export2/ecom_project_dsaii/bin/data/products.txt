@@ -1,0 +1,21 @@
+789|A4 Sheets (Bundle of 500)|250.0
+456|Notebook - Long Size|69.0123
+123|Ballpoint Pen - Blue|10.0
+834|Wireless Mouse|799.0
+267|Mechanical Keyboard|2499.0
+591|USB Type-C Cable|399.0
+902|Laptop Stand|1299.0
+348|HD Webcam|1899.0
+675|Bluetooth Speaker|1499.0
+114|Wireless Earbuds|2199.0
+738|External Hard Drive 1TB|5499.0
+429|Pen Drive 64GB|699.0
+856|Smart Watch|3999.0
+315|Phone Charger|899.0
+964|Desk Lamp|799.0
+207|Calculator|499.0
+583|Office Chair|6499.0
+741|Water Bottle|349.0
+392|Backpack|1599.0
+618|Printer Ink Cartridge|899.0
+144|zel pen|100.0
